@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5d8ff">
+  <title>KIRA KIRA MEMO CLUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="sparkle sparkle-a">✦</div><div class="sparkle sparkle-b">♡</div>
+  <header class="topbar">
+    <div class="logo-mark">K★</div>
+    <div><div class="eyebrow">WELCOME TO OUR LITTLE INTERNET</div><h1>KIRA KIRA MEMO CLUB</h1></div>
+    <div class="status"><span class="status-dot"></span> ONLINE</div>
+  </header>
+
+  <main>
+    <section class="hero panel">
+      <div class="hero-copy">
+        <div class="pill">✧ FRIENDS ONLY? YOUR CHOICE! ✧</div>
+        <h2>みんなのメモを、<br><span>きらきら共有。</span></h2>
+        <p>書いて、貼って、シェアして。<br>ここはみんなの小さな秘密基地 ♡</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one">♡</div><div class="orb orb-two">✦</div>
+        <div class="pixel-window"><div class="window-bar">MY MEMO SPACE <span>×</span></div><div class="window-body">HELLO!!<br><b>☆ LET'S WRITE ☆</b><br><small>♡ ✧ ♡ ✧ ♡</small></div></div>
+      </div>
+    </section>
+
+    <section class="join-row panel">
+      <div class="field-wrap"><label for="nickname">YOUR NICKNAME</label><input id="nickname" maxlength="24" placeholder="なまえを入力してね"></div>
+      <div class="room-info"><label>SHARED ROOM</label><div id="roomLabel">まだルームに入っていません</div></div>
+      <button id="createRoom" class="btn btn-primary">＋ 新しいルーム</button>
+      <button id="copyLink" class="btn btn-secondary" disabled>↗ 招待リンクをコピー</button>
+    </section>
+
+    <section class="workspace">
+      <div class="section-heading"><div><div class="eyebrow">YOUR SHARED SPACE</div><h2>♡ MEMO BOARD</h2></div><div class="tiny-sticker">PIXEL POWER! ✦</div></div>
+      <div id="notice" class="notice">まずは「新しいルーム」を作ってね。友達は招待リンクから参加できるよ。</div>
+      <form id="memoForm" class="composer panel">
+        <div class="composer-top"><span class="mini-label">✧ NEW MEMO ✧</span><span class="mini-label">WRITE SOMETHING CUTE!</span></div>
+        <input id="memoTitle" maxlength="80" placeholder="メモのタイトル…" required>
+        <textarea id="memoBody" rows="4" maxlength="5000" placeholder="ここにメモを書いてね ♡"></textarea>
+        <div class="composer-bottom">
+          <label class="upload-btn">▧ 画像を添付<input id="imageInput" type="file" accept="image/*" multiple hidden></label>
+          <span id="fileNames" class="file-names">画像は最大5枚・各5MB</span>
+          <button class="btn btn-primary" type="submit">POST MEMO ✦</button>
+        </div>
+        <div id="preview" class="preview-grid"></div>
+      </form>
+      <div id="memoList" class="memo-grid"></div>
+    </section>
+  </main>
+  <footer>★ KIRA KIRA MEMO CLUB ★ <span>MADE FOR SHARING WITH FRIENDS</span></footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
